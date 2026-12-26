@@ -21,11 +21,9 @@ Java · TypeScript · JavaScript · HTML5 · CSS3 · SQL
 #### Frameworks y Librerías:
 ![Frameworks](https://skillicons.dev/icons?i=angular)&nbsp;
 <img width="auto" height="48" alt="angular material" src="https://github.com/user-attachments/assets/897e75e8-7245-4793-a1c8-d0c9083a058b" />
-![Frameworks](https://skillicons.dev/icons?i=react,spring)
-<img width="auto" height="48" alt="jakarta ee" src="https://github.com/user-attachments/assets/d0e2e33b-05f9-4780-8bc2-6994e84e3b5b" />
-![Frameworks](https://skillicons.dev/icons?i=nodejs,tailwind)
+![Frameworks](https://skillicons.dev/icons?i=react,spring,nodejs,tailwind)
 <img width="auto" height="48" alt="socket.io" src="https://github.com/user-attachments/assets/91f0e7d8-3703-416e-923c-57be1b6081d1" /><br>
-Angular · Angular Material · React · Spring Boot · Jakarta EE · Node.js · Tailwind CSS · Socket.IO
+Angular · Angular Material · React · Spring Boot · Node.js · Tailwind CSS · Socket.IO
 
 #### Bases de Datos:
 <img width="auto" height="48" alt="oracle" src="https://github.com/user-attachments/assets/50b7af97-08e1-4596-a7e5-df576ccf9a4b" />&nbsp;
