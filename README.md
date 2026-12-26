@@ -14,9 +14,9 @@
 ### Stack Tecnológico
 
 #### Lenguajes
-![Lenguajes](https://skillicons.dev/icons?i=java,ts,js,py,html,css)
+![Lenguajes](https://skillicons.dev/icons?i=java,ts,js,html,css)
 <img width="100" height="auto" alt="sql" src="https://github.com/user-attachments/assets/e2a5665f-39f8-4f4a-a542-0953284ec23a" /><br>
-Java · TypeScript · JavaScript · Python · HTML5 · CSS3 · SQL
+Java · TypeScript · JavaScript · HTML5 · CSS3 · SQL
 
 #### Frameworks y Librerías
 ![Frameworks](https://skillicons.dev/icons?i=angular)&nbsp;
