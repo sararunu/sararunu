@@ -13,12 +13,12 @@
 
 ### Stack Tecnológico
 
-#### Lenguajes
+#### Lenguajes:
 ![Lenguajes](https://skillicons.dev/icons?i=java,ts,js,html,css)
 <img width="100" height="auto" alt="sql" src="https://github.com/user-attachments/assets/e2a5665f-39f8-4f4a-a542-0953284ec23a" /><br>
 Java · TypeScript · JavaScript · HTML5 · CSS3 · SQL
 
-#### Frameworks y Librerías
+#### Frameworks y Librerías:
 ![Frameworks](https://skillicons.dev/icons?i=angular)&nbsp;
 <img width="auto" height="48" alt="angular material" src="https://github.com/user-attachments/assets/897e75e8-7245-4793-a1c8-d0c9083a058b" />
 ![Frameworks](https://skillicons.dev/icons?i=react,spring)
@@ -27,14 +27,14 @@ Java · TypeScript · JavaScript · HTML5 · CSS3 · SQL
 <img width="auto" height="48" alt="socket.io" src="https://github.com/user-attachments/assets/91f0e7d8-3703-416e-923c-57be1b6081d1" /><br>
 Angular · Angular Material · React · Spring Boot · Jakarta EE · Node.js · Tailwind CSS · Socket.IO
 
-#### Bases de Datos
+#### Bases de Datos:
 <img width="auto" height="48" alt="oracle" src="https://github.com/user-attachments/assets/50b7af97-08e1-4596-a7e5-df576ccf9a4b" />&nbsp;
 ![Bases de Datos](https://skillicons.dev/icons?i=mysql,mongodb,sqlite)
 <img width="auto" height="48" alt="h2-console" src="https://github.com/user-attachments/assets/8ff17f88-9263-43de-a3ea-075375b71850" />
 <img width="auto" height="48" alt="flyway" src="https://github.com/user-attachments/assets/9093a508-16c2-4287-a007-31050096e201" /><br>
 Oracle · MySQL · MongoDB (GridFS) · SQLite · H2 · Flyway
 
-#### DevOps y Herramientas
+#### DevOps y Herramientas:
 <img width="auto" height="48" alt="playwright" src="https://github.com/user-attachments/assets/07a07ab7-45e7-47a7-bfd8-b204a83bce52" />&nbsp;
 ![Herramientas](https://skillicons.dev/icons?i=docker,git,github,postman)<br>
 Playwright (Testing E2E) · Docker · Git · GitHub · Postman
