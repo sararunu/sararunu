@@ -48,5 +48,5 @@ Playwright (Testing E2E) · Docker · Git · GitHub · Postman
 
 ---
 
-### Contacto
-* **LinkedIn:** *(Añade aquí tu enlace en cuanto crees tu perfil)*
+### Contacto 💼
+* **LinkedIn:** https://www.linkedin.com/in/sararuiznunez/
