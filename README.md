@@ -6,7 +6,7 @@
 
 ### Sobre mí
 * Recién titulada en **DAW** con experiencia práctica desarrollando aplicaciones web completas desde cero.
-* En mis prácticas en **Sstrategy** trabajé junto a otro compañero en el desarrollo desde cero de una aplicación web utilizando **Angular** en el frontend, **Spring Boot** en el backend y **MySQL / H2** como bases de datos.
+* En mis prácticas en **Sstrategy** trabajé junto a otro compañero en el desarrollo desde cero de una aplicación web utilizando **Angular (TypeScript)** en el frontend, **Spring Boot (Java)** en el backend y **MySQL / H2** como bases de datos.
 * Me gusta crear soluciones funcionales, aprender buenas prácticas de arquitectura y combinar distintas tecnologías en proyectos propios (desde APIs REST hasta asistentes de IA en local).
 
 ---
